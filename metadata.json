@@ -1,0 +1,6 @@
+{
+  "name": "Class 10 Life Processes Quiz",
+  "description": "Interactive 100-question NCERT Class 10 Biology quiz on Life Processes (30 Easy, 50 Moderate, 20 Difficult) with website embed and standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
